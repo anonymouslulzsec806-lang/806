@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Showgirl</string>
+    <string name="tagline">The Life of a Showgirl</string>
+    <string name="nav_stage">Stage</string>
+    <string name="nav_setlist">Setlist</string>
+    <string name="nav_atelier">Atelier</string>
+    <string name="nav_quiz">Showgirl Test</string>
+    <string name="nav_terminal">Terminal 2</string>
+</resources>

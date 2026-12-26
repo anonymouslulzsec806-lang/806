@@ -1,0 +1,8 @@
+{
+  "name": "Remix Showgirl",
+  "description": "An interactive backstage companion, stage setlist cue deck, costume atelier, and showgirl life trivia experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
